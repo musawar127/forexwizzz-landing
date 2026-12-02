@@ -378,7 +378,7 @@ export default function PropFirmConsistencyCalculatorPage() {
                 <span className="text-trading-gold text-glow-gold">Drawdown Rules</span>
               </h2>
               <div className="space-y-4 text-base text-muted-foreground leading-relaxed">
-                <p>A consistency rule controls how concentrated profit may be. A drawdown rule controls how much loss the account may experience. They are not interchangeable.</p>
+                <p>A consistency rule controls how concentrated profit may be. A drawdown rule controls how much loss the account may experience. They are not interchangeable. To check the gain needed to recover from a drawdown, max drawdown from your trades, losing-streak drawdown and static or daily drawdown limits, use the <Link href="/tools/drawdown-calculator/" className="text-trading-green underline underline-offset-2 hover:text-trading-green/80">Drawdown Calculator</Link>.</p>
                 <p>You can pass a consistency rule and still fail a drawdown rule, or vice versa. Both may apply simultaneously. To model losing-streak probability and drawdown risk across many trades, use the{" "}
                   <Link href="/tools/risk-of-ruin-calculator/" className="text-trading-green underline underline-offset-2 hover:text-trading-green/80">Risk of Ruin Calculator</Link>.
                 </p>

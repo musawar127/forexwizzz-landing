@@ -544,7 +544,8 @@ export default function ForexRiskManagementForBeginnersPage() {
                 ))}
               </ul>
               <p>This article deliberately does not recommend a specific percentage. The decision belongs to each trader, ideally after understanding the consequences of drawdown (explained below). To model how different risk percentages affect losing-streak probability and drawdown over many trades, use the{" "}
-                <Link href="/tools/risk-of-ruin-calculator/" className="text-trading-gold underline underline-offset-2 hover:text-trading-gold/80 transition-colors">Risk of Ruin Calculator</Link>.
+                <Link href="/tools/risk-of-ruin-calculator/" className="text-trading-gold underline underline-offset-2 hover:text-trading-gold/80 transition-colors">Risk of Ruin Calculator</Link>. To check the gain needed to recover from a drawdown, max drawdown from a trade list, losing-streak drawdown and prop firm drawdown limits, use the{" "}
+                <Link href="/tools/drawdown-calculator/" className="text-trading-gold underline underline-offset-2 hover:text-trading-gold/80 transition-colors">Drawdown Calculator</Link>.
               </p>
             </div>
           </div>

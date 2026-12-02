@@ -353,7 +353,7 @@ export default function RiskOfRuinCalculatorPage() {
                     </tbody>
                   </table>
                 </div>
-                <p className="text-xs text-muted-foreground/70">This is deterministic percentage mathematics — not a simulation.</p>
+                <p className="text-xs text-muted-foreground/70">This is deterministic percentage mathematics — not a simulation. To test recovery, max drawdown from a trade list, losing-streak drawdown and prop firm drawdown limits on your own numbers, use the <Link href="/tools/drawdown-calculator/" className="text-trading-green underline underline-offset-2 hover:text-trading-green/80">Drawdown Calculator</Link>.</p>
               </div>
             </div>
           </div>

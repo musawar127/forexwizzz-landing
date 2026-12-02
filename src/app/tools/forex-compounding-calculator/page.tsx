@@ -242,7 +242,7 @@ export default function ForexCompoundingCalculatorPage() {
               </h2>
               <div className="space-y-4 text-base text-muted-foreground leading-relaxed">
                 <p>A 10% gain followed by a 10% loss does not return you to your starting balance. Starting with $1,000: a 10% gain gives $1,100. A 10% loss on $1,100 is $110, leaving $990 — not $1,000.</p>
-                <p>This asymmetry means losing periods have a larger impact than they appear. A 50% drawdown requires a 100% gain to recover. The calculator tracks the maximum drawdown and the recovery gain required.</p>
+                <p>This asymmetry means losing periods have a larger impact than they appear. A 50% drawdown requires a 100% gain to recover. The calculator tracks the maximum drawdown and the recovery gain required. To test recovery gain, max drawdown from a trade list, losing-streak drawdown and prop firm limits on your own numbers, use the <Link href="/tools/drawdown-calculator/" className="text-trading-green underline underline-offset-2 hover:text-trading-green/80">Drawdown Calculator</Link>.</p>
               </div>
             </div>
           </div>

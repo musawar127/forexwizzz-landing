@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   Calculator, Clock, Percent, TrendingUp, Coins, Calendar, Target, Activity,
-  BarChart3, Crosshair, ArrowRight, BookOpen, ShieldCheck, MessageCircle,
+  BarChart3, Crosshair, ArrowRight, BookOpen, TrendingDown, MessageCircle,
 } from "lucide-react";
 import {
   FadeSection, FadeIn, HeroAnimation, PulsingGlow, StickyTelegramButton,
@@ -32,6 +32,9 @@ export const metadata: Metadata = {
     "prop firm consistency calculator",
     "forex compounding calculator",
     "risk of ruin calculator",
+    "drawdown calculator",
+    "forex drawdown calculator",
+    "max drawdown calculator",
   ],
   alternates: { canonical: TOOLS_CANONICAL },
   openGraph: {
@@ -72,6 +75,7 @@ const collectionPageStructuredData = {
       { "@type": "ListItem", position: 8, name: "Risk of Ruin & Losing Streak Calculator", url: "https://forexwizard.online/tools/risk-of-ruin-calculator/" },
       { "@type": "ListItem", position: 9, name: "Forex Compounding Calculator", url: "https://forexwizard.online/tools/forex-compounding-calculator/" },
       { "@type": "ListItem", position: 10, name: "Forex Position Size Calculator", url: "https://forexwizard.online/tools/forex-position-size-calculator/" },
+      { "@type": "ListItem", position: 11, name: "Drawdown Calculator", url: "https://forexwizard.online/tools/drawdown-calculator/" },
     ],
   },
 };
@@ -112,7 +116,7 @@ const faqPageStructuredData = {
     {
       "@type": "Question",
       name: "How much gain do I need to recover from a drawdown?",
-      acceptedAnswer: { "@type": "Answer", text: "The gain needed equals drawdown ÷ (1 − drawdown). A 10% loss needs about an 11.1% gain to recover, a 20% loss needs 25% and a 50% loss needs 100%. This is why limiting risk per trade matters. A dedicated Drawdown Calculator is coming soon." },
+      acceptedAnswer: { "@type": "Answer", text: "The gain needed equals drawdown ÷ (1 − drawdown). A 10% loss needs about an 11.1% gain to recover, a 20% loss needs 25% and a 50% loss needs 100%. This is why limiting risk per trade matters. Use the Drawdown Calculator at https://forexwizard.online/tools/drawdown-calculator/ to test your own numbers." },
     },
     {
       "@type": "Question",
@@ -138,11 +142,10 @@ const activeTools = [
   { href: "/tools/risk-of-ruin-calculator/", title: "Risk of Ruin & Losing Streak Calculator", desc: "Estimate losing-streak probability, compounded drawdown, recovery requirements and finite-horizon threshold risk from your trading statistics.", bestFor: "understanding how likely a losing streak is and how deep a drawdown could get.", icon: <Activity className="w-7 h-7 text-trading-green" /> },
   { href: "/tools/forex-compounding-calculator/", title: "Forex Compounding Calculator", desc: "Model trading account growth with compounding returns, deposits, withdrawals, fees, variable returns and win/loss simulation. View charts and export CSV.", bestFor: "planning account growth with deposits, withdrawals and fees.", icon: <BarChart3 className="w-7 h-7 text-trading-green" /> },
   { href: "/tools/forex-position-size-calculator/", title: "Forex Position Size Calculator", desc: "Calculate lot size, pip value and risk for major forex currency pairs using your balance, stop loss and broker settings.", bestFor: "sizing positions on EUR/USD, GBP/USD and other currency pairs.", icon: <Crosshair className="w-7 h-7 text-trading-green" /> },
+  { href: "/tools/drawdown-calculator/", title: "Drawdown Calculator", desc: "Calculate the gain needed to recover from a drawdown, find max drawdown from your trades, test losing streaks and check prop firm drawdown limits.", bestFor: "understanding how deep a drawdown is and how much you need to recover.", icon: <TrendingDown className="w-7 h-7 text-trading-green" /> },
 ];
 
-const upcomingTools = [
-  { title: "Drawdown Calculator", desc: "Calculate how much gain is needed to recover from a given percentage drawdown.", icon: <ShieldCheck className="w-6 h-6 text-muted-foreground/50" /> },
-];
+const upcomingTools: { title: string; desc: string; icon: React.ReactNode }[] = [];
 
 const whichCalculatorTable = [
   { want: "Decide how many lots of gold to trade", tool: "XAUUSD Lot Size & Risk Calculator", href: "https://forexwizard.online/xauusd-lot-size/" },
@@ -155,6 +158,7 @@ const whichCalculatorTable = [
   { want: "Check a prop firm best-day or consistency rule", tool: "Prop Firm Consistency Rule Calculator", href: "https://forexwizard.online/tools/prop-firm-consistency-calculator/" },
   { want: "Understand losing streaks and drawdown risk", tool: "Risk of Ruin & Losing Streak Calculator", href: "https://forexwizard.online/tools/risk-of-ruin-calculator/" },
   { want: "Project account growth over time", tool: "Forex Compounding Calculator", href: "https://forexwizard.online/tools/forex-compounding-calculator/" },
+  { want: "Work out how much gain you need to recover from a loss", tool: "Drawdown Calculator", href: "https://forexwizard.online/tools/drawdown-calculator/" },
 ];
 
 const relatedGuides = [
@@ -253,6 +257,7 @@ export default function ToolsPage() {
         </FadeSection>
 
         {/* COMING SOON */}
+        {upcomingTools.length > 0 && (
         <FadeSection className="py-16 md:py-20 px-4">
           <div className="max-w-6xl mx-auto">
             <h2 id="coming-soon" className="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-4 text-center">
@@ -277,6 +282,7 @@ export default function ToolsPage() {
             </div>
           </div>
         </FadeSection>
+        )}
 
         {/* WHICH CALCULATOR */}
         <FadeSection className="py-16 md:py-20 px-4">
@@ -416,7 +422,7 @@ export default function ToolsPage() {
               </details>
               <details className="glass-strong rounded-2xl gradient-border group">
                 <summary className="flex items-center justify-between p-5 cursor-pointer list-none select-none"><h3 className="text-base font-bold text-foreground pr-4">How much gain do I need to recover from a drawdown?</h3><ArrowRight className="w-5 h-5 text-trading-gold shrink-0 transition-transform group-open:rotate-45" /></summary>
-                <div className="px-5 pb-5 -mt-2"><p className="text-sm text-muted-foreground leading-relaxed">The gain needed equals drawdown ÷ (1 − drawdown). A 10% loss needs about an 11.1% gain to recover, a 20% loss needs 25% and a 50% loss needs 100%. This is why limiting risk per trade matters. A dedicated Drawdown Calculator is coming soon.</p></div>
+                <div className="px-5 pb-5 -mt-2"><p className="text-sm text-muted-foreground leading-relaxed">The gain needed equals drawdown ÷ (1 − drawdown). A 10% loss needs about an 11.1% gain to recover, a 20% loss needs 25% and a 50% loss needs 100%. This is why limiting risk per trade matters. Use the <Link href="/tools/drawdown-calculator/" className="text-trading-green underline underline-offset-2 hover:text-trading-green/80 transition-colors">Drawdown Calculator</Link> to test your own numbers.</p></div>
               </details>
               <details className="glass-strong rounded-2xl gradient-border group">
                 <summary className="flex items-center justify-between p-5 cursor-pointer list-none select-none"><h3 className="text-base font-bold text-foreground pr-4">What time does the forex market open and close in my time zone?</h3><ArrowRight className="w-5 h-5 text-trading-gold shrink-0 transition-transform group-open:rotate-45" /></summary>
