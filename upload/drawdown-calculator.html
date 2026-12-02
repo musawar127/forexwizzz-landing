@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Drawdown Calculator for Forex & XAUUSD | Forex Wizard</title>
+<meta name="description" content="Free drawdown calculator: find the gain needed to recover from a drawdown, max drawdown from your trades, losing-streak drawdown and prop firm limits. No signup.">
+<meta name="keywords" content="drawdown calculator,forex drawdown calculator,max drawdown calculator,drawdown recovery calculator,trading drawdown calculator,XAUUSD drawdown calculator,prop firm max drawdown calculator,drawdown recovery formula,losing streak drawdown">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://forexwizard.online/tools/drawdown-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Forex Wizard">
+<meta property="og:title" content="Free Drawdown Calculator for Forex & XAUUSD | Forex Wizard">
+<meta property="og:description" content="Calculate drawdown recovery, max drawdown, losing-streak drawdown and prop firm limits. Free, instant, no login.">
+<meta property="og:url" content="https://forexwizard.online/tools/drawdown-calculator/">
+<meta property="og:image" content="https://forexwizard.online/tools-og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Drawdown Calculator for Forex & XAUUSD">
+<meta name="twitter:description" content="Gain needed to recover, max drawdown from trades, losing streaks and prop firm limits.">
+<meta name="twitter:image" content="https://forexwizard.online/tools-og-image.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"Drawdown Calculator","url":"https://forexwizard.online/tools/drawdown-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any (browser)","description":"Free drawdown calculator for forex and XAUUSD traders: recovery gain, max drawdown from trade results, losing-streak drawdown and prop firm drawdown limits.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Forex Wizard","url":"https://forexwizard.online/"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://forexwizard.online/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://forexwizard.online/tools/"},{"@type":"ListItem","position":3,"name":"Drawdown Calculator","item":"https://forexwizard.online/tools/drawdown-calculator/"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do you calculate drawdown?","acceptedAnswer":{"@type":"Answer","text":"Drawdown % = (peak balance − current balance) ÷ peak balance × 100. If your account peaked at $10,000 and now stands at $8,000, the drawdown is 20%."}},
+{"@type":"Question","name":"How much gain do I need to recover from a drawdown?","acceptedAnswer":{"@type":"Answer","text":"Gain needed = drawdown ÷ (1 − drawdown). A 10% drawdown needs about 11.1%, 20% needs 25%, 50% needs 100% and 80% needs 400%."}},
+{"@type":"Question","name":"What is a good max drawdown for forex trading?","acceptedAnswer":{"@type":"Answer","text":"There is no universal figure. Many traders aim to keep max drawdown under 10–20% of equity, and prop firms commonly impose limits of 5–12%. Lower risk per trade keeps drawdown smaller."}},
+{"@type":"Question","name":"What is the difference between balance drawdown and equity drawdown?","acceptedAnswer":{"@type":"Answer","text":"Balance drawdown counts closed trades only. Equity drawdown also includes floating profit and loss on open trades, so it can be deeper intraday. Prop firms often measure equity."}},
+{"@type":"Question","name":"How many losses in a row does it take to hit my drawdown limit?","acceptedAnswer":{"@type":"Answer","text":"With fixed-percentage risk, losses to breach = ln(1 − limit) ÷ ln(1 − risk). Risking 1% per trade, about 11 consecutive losses reach a 10% drawdown."}}
+]}]}
+</script>
+<style>
+:root{--bg:#0b1020;--card:#121a30;--tx:#e8ecf6;--mu:#9aa6c4;--ac:#f5b942;--bd:#25304f;--bad:#ff6b6b;color-scheme:dark}
+@media(prefers-color-scheme:light){:root{--bg:#f6f8fc;--card:#fff;--tx:#14192b;--mu:#566080;--ac:#b7791f;--bd:#d9dfee;--bad:#c53030;color-scheme:light}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}header,footer{padding:14px 20px;border-bottom:1px solid var(--bd);display:flex;flex-wrap:wrap;gap:14px;align-items:center}footer{border:0;border-top:1px solid var(--bd);margin-top:40px;color:var(--mu);font-size:14px}
+header b{margin-right:auto}
+#dd{max-width:900px;margin:0 auto;padding:20px 16px;
+h1{font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.2;margin:.4em 0}h2{margin-top:2em;font-size:1.45rem}h3{font-size:1.1rem}
+.crumb{font-size:14px;color:var(--mu)}.lead{color:var(--mu)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.tabs button{flex:1 1 140px;padding:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:10px;font:600 14px system-ui,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ac);color:#111;border-color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-top:12px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+label{display:block;font-size:13px;color:var(--mu);font-weight:600}
+input,textarea{width:100%;margin-top:4px;padding:10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:16px system-ui,sans-serif}
+textarea{min-height:90px;resize:vertical}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:16px}
+.r{border:1px solid var(--bd);border-radius:10px;padding:12px}.r span{display:block;font-size:13px;color:var(--mu)}.r b{font-size:1.25rem}
+.hl{border-color:var(--ac)}.hl b{color:var(--ac)}.bad b{color:var(--bad);font-size:1rem}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;margin-top:10px}th,td{padding:8px 10px;border-bottom:1px solid var(--bd);text-align:left;font-size:15px}th{color:var(--mu)}
+details{border-bottom:1px solid var(--bd);padding:10px 0}summary{cursor:pointer;font-weight:600}
+.note{font-size:14px;color:var(--mu)}
+.cta{display:inline-block;margin-top:8px;padding:10px 18px;background:var(--ac);color:#111;border-radius:8px;font-weight:700;text-decoration:none}
+}
+</style>
+</head>
+<body>
+<header><b>Forex Wizard</b><a href="/forex-signals/">Forex Signals</a><a href="/gold-signals/">Gold Signals</a><a href="/xauusd-analysis/">XAUUSD Analysis</a><a href="/tools/">Tools</a><a href="/blog/">Blog</a></header>
+<main id="dd">
+<p class="crumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Drawdown Calculator</p>
+<h1>Drawdown Calculator for Forex &amp; XAUUSD</h1>
+<p class="lead">Find out how much gain you need to recover from a drawdown, measure the max drawdown in your trade history, see what a losing streak does to your account and check your prop firm drawdown limit. Free, instant and runs in your browser with no signup.</p>
+
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-t="1">Recovery</button>
+<button role="tab" aria-selected="false" data-t="2">Max Drawdown</button>
+<button role="tab" aria-selected="false" data-t="3">Losing Streak</button>
+<button role="tab" aria-selected="false" data-t="4">Prop Firm Limit</button>
+</div>
+
+<section class="card" id="p1">
+<div class="g">
+<label>Peak balance ($)<input id="a1" type="number" min="0" step="any" value="10000" inputmode="decimal"></label>
+<label>Drawdown (%)<input id="b1" type="number" min="0" max="99.99" step="any" value="20" inputmode="decimal"></label>
+<label>Avg monthly return (%) <small>optional</small><input id="c1" type="number" min="0" step="any" value="5" inputmode="decimal"></label>
+</div><div class="res" id="o1"></div>
+</section>
+
+<section class="card" id="p2" hidden>
+<div class="g"><label>Starting balance ($)<input id="a2" type="number" min="0" step="any" value="10000" inputmode="decimal"></label></div>
+<label style="margin-top:12px">Trade results in $ (separate with commas, spaces or new lines; losses as negative numbers)
+<textarea id="b2">120, -80, 150, -200, -150, 90, 300, -100, -120, 250</textarea></label>
+<div class="res" id="o2"></div>
+</section>
+
+<section class="card" id="p3" hidden>
+<div class="g">
+<label>Account balance ($)<input id="a3" type="number" min="0" step="any" value="10000" inputmode="decimal"></label>
+<label>Risk per trade (%)<input id="b3" type="number" min="0" max="99" step="any" value="2" inputmode="decimal"></label>
+<label>Consecutive losses<input id="c3" type="number" min="1" max="1000" step="1" value="10" inputmode="numeric"></label>
+</div><div class="res" id="o3"></div>
+<div class="tw" id="t3"></div>
+</section>
+
+<section class="card" id="p4" hidden>
+<div class="g">
+<label>Account size ($)<input id="a4" type="number" min="0" step="any" value="100000" inputmode="decimal"></label>
+<label>Max drawdown limit (%)<input id="b4" type="number" min="0" max="99" step="any" value="10" inputmode="decimal"></label>
+<label>Daily loss limit (%)<input id="c4" type="number" min="0" max="99" step="any" value="5" inputmode="decimal"></label>
+<label>Risk per trade (%)<input id="d4" type="number" min="0" max="99" step="any" value="1" inputmode="decimal"></label>
+</div><div class="res" id="o4"></div>
+</section>
+<p class="note">Educational estimates only. Spreads, slippage, commissions and gaps change real results. Check your broker or prop firm rules for how drawdown is measured.</p>
+
+<h2>What Is Drawdown in Trading?</h2>
+<p>Drawdown is the fall in your account from a peak to a later low, shown as a percentage of that peak. It is the most common way to measure risk in forex and gold (XAUUSD) trading, because it shows how much pain a strategy puts you through before it recovers. <strong>Max drawdown</strong> is the largest peak-to-trough fall in a period, and <strong>current drawdown</strong> is how far you are below your latest peak right now.</p>
+
+<h2>Drawdown Formulas</h2>
+<ul>
+<li><strong>Drawdown %</strong> = (Peak − Current) ÷ Peak × 100</li>
+<li><strong>Gain needed to recover %</strong> = Drawdown ÷ (1 − Drawdown) × 100</li>
+<li><strong>Balance after N losses</strong> = Balance × (1 − Risk)<sup>N</sup></li>
+<li><strong>Losses to hit a limit</strong> = ln(1 − Limit) ÷ ln(1 − Risk)</li>
+</ul>
+
+<h2>Drawdown Recovery Table</h2>
+<p>Recovery is not linear. The deeper the hole, the disproportionately larger the gain required.</p>
+<div class="tw"><table><thead><tr><th>Drawdown</th><th>Gain needed to recover</th></tr></thead><tbody>
+<tr><td>5%</td><td>5.26%</td></tr><tr><td>10%</td><td>11.11%</td></tr><tr><td>15%</td><td>17.65%</td></tr><tr><td>20%</td><td>25.00%</td></tr><tr><td>25%</td><td>33.33%</td></tr><tr><td>30%</td><td>42.86%</td></tr><tr><td>40%</td><td>66.67%</td></tr><tr><td>50%</td><td>100.00%</td></tr><tr><td>60%</td><td>150.00%</td></tr><tr><td>70%</td><td>233.33%</td></tr><tr><td>80%</td><td>400.00%</td></tr><tr><td>90%</td><td>900.00%</td></tr>
+</tbody></table></div>
+
+<h2>Worked Example: A $10,000 Gold Account</h2>
+<p>This is an educational example, not a trade recommendation. An XAUUSD account grows to $10,000, then a run of losing trades takes it to $7,500. Drawdown is ($10,000 − $7,500) ÷ $10,000 = <strong>25%</strong>. To get back to $10,000 you need $2,500 on $7,500, which is a <strong>33.33%</strong> gain, not 25%. At 5% a month that is about 6 months. Risking 1% per trade instead of 3% would have made a 25% drawdown far less likely. See our <a href="/blog/forex-risk-management-for-beginners/">forex risk management guide</a> for position sizing basics.</p>
+
+<h2>How to Keep Drawdown Under Control</h2>
+<ul>
+<li>Risk a fixed small percentage per trade, commonly 0.5–2%. Use the <a href="/xauusd-lot-size/">XAUUSD Lot Size Calculator</a> or <a href="/tools/forex-position-size-calculator/">Forex Position Size Calculator</a>.</li>
+<li>Only take trades with enough reward. Check them with the <a href="/tools/risk-reward-calculator/">Risk Reward Calculator</a>.</li>
+<li>Understand how likely a bad run is with the <a href="/tools/risk-of-ruin-calculator/">Risk of Ruin &amp; Losing Streak Calculator</a>.</li>
+<li>Project growth after recovery with the <a href="/tools/forex-compounding-calculator/">Forex Compounding Calculator</a>.</li>
+<li>On funded accounts, also check the <a href="/tools/prop-firm-consistency-calculator/">Prop Firm Consistency Rule Calculator</a>.</li>
+</ul>
+
+<h2>Drawdown Calculator FAQ</h2>
+<details open><summary>How do you calculate drawdown?</summary><p>Subtract your current balance from your peak balance, divide by the peak, then multiply by 100. A peak of $10,000 and a current balance of $8,000 is a 20% drawdown.</p></details>
+<details><summary>How much gain do I need to recover from a drawdown?</summary><p>Divide the drawdown by (1 − drawdown). A 10% drawdown needs about 11.1%, 20% needs 25%, 50% needs 100% and 80% needs 400%.</p></details>
+<details><summary>What is a good max drawdown for forex trading?</summary><p>There is no universal figure. Many traders aim to keep max drawdown under 10–20%, and prop firms commonly set limits of 5–12%. Lower risk per trade keeps drawdown smaller.</p></details>
+<details><summary>What is the difference between balance drawdown and equity drawdown?</summary><p>Balance drawdown counts closed trades only. Equity drawdown also includes floating profit and loss on open trades, so it can be deeper intraday. Prop firms often measure equity.</p></details>
+<details><summary>How many losses in a row does it take to hit my drawdown limit?</summary><p>Use ln(1 − limit) ÷ ln(1 − risk). Risking 1% per trade, about 11 consecutive losses reach a 10% drawdown. The Losing Streak and Prop Firm Limit tabs calculate this for you.</p></details>
+<details><summary>Is this drawdown calculator free?</summary><p>Yes. It is free, needs no registration and runs entirely in your browser. Your numbers are never sent to a server.</p></details>
+
+<p><a class="cta" href="https://t.me/ForexWizzz">Join Free Telegram</a></p>
+<p class="note">Risk Disclaimer: Forex and other financial markets involve significant risk of loss and are not suitable for all investors. This tool is for educational purposes only and is not financial advice.</p>
+</main>
+<footer><a href="/">Home</a><a href="/tools/">Trading Tools</a><a href="/blog/">Blog</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-use/">Terms of Use</a><a href="/risk-disclosure/">Risk Disclosure</a><a href="/contact/">Contact</a></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},n=function(i){return parseFloat($(i).value)},
+f=function(x,d){d=d==null?2:d;return isFinite(x)?x.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}):"\u2014"},
+b=function(t,v,c){return '<div class="r'+(c?" "+c:"")+'"><span>'+t+"</span><b>"+v+"</b></div>"},
+err=function(){return b("Check your inputs","Enter valid positive numbers","bad")};
+function c1(){var p=n("a1"),d=n("b1"),r=n("c1"),o=$("o1");
+if(!(p>0)||!(d>=0&&d<100)){o.innerHTML=err();return}
+var cur=p*(1-d/100),g=d/(100-d)*100,h=b("Balance after drawdown","$"+f(cur))+b("Loss from peak","$"+f(p-cur))+b("Gain needed to recover",f(g)+"%","hl")+b("Profit needed","$"+f(p-cur));
+if(r>0&&d>0)h+=b("Months to recover at "+f(r,1)+"%/mo",f(Math.log(1/(1-d/100))/Math.log(1+r/100),1));
+o.innerHTML=h}
+function c2(){var s=n("a2"),o=$("o2"),t=$("b2").value.split(/[\s,;]+/).map(parseFloat).filter(isFinite);
+if(!(s>0)||!t.length){o.innerHTML=err();return}
+var e=s,pk=s,md=0,mu=0,w=0,l=0,x,i,dd;
+for(i=0;i<t.length;i++){x=t[i];e+=x;if(x>0)w++;else if(x<0)l++;if(e>pk)pk=e;dd=(pk-e)/pk;if(dd>md){md=dd;mu=pk-e}}
+var cd=(pk-e)/pk,net=e-s;
+o.innerHTML=b("Max drawdown",f(md*100)+"%","hl")+b("Max drawdown ($)","$"+f(mu))+b("Gain to recover max DD",md<1?f(md/(1-md)*100)+"%":"\u2014")+b("Current drawdown",f(cd*100)+"%")+b("Net profit","$"+f(net))+b("Ending balance","$"+f(e))+b("Trades / win rate",t.length+" / "+(w+l?f(w/(w+l)*100,1):"0")+"%")+b("Recovery factor",mu>0?f(net/mu):"\u2014")}
+function c3(){var B=n("a3"),r=n("b3")/100,N=Math.floor(n("c3")),o=$("o3"),t=$("t3");
+if(!(B>0)||!(r>0&&r<1)||!(N>=1&&N<=1000)){o.innerHTML=err();t.innerHTML="";return}
+var k=Math.pow(1-r,N);
+o.innerHTML=b("Balance after "+N+" losses","$"+f(B*k))+b("Drawdown",f((1-k)*100)+"%","hl")+b("Gain needed to recover",k>0?f((1/k-1)*100)+"%":"\u2014");
+var rows="",a=[3,5,10,15,20],i,q;
+for(i=0;i<a.length;i++){q=Math.pow(1-r,a[i]);rows+="<tr><td>"+a[i]+"</td><td>$"+f(B*q)+"</td><td>"+f((1-q)*100)+"%</td><td>"+f((1/q-1)*100)+"%</td></tr>"}
+t.innerHTML="<table><thead><tr><th>Losses in a row</th><th>Balance</th><th>Drawdown</th><th>Gain to recover</th></tr></thead><tbody>"+rows+"</tbody></table>"}
+function c4(){var S=n("a4"),L=n("b4")/100,D=n("c4")/100,r=n("d4")/100,o=$("o4");
+if(!(S>0)||!(L>0&&L<1)||!(r>0&&r<1)||!(D>=0&&D<1)){o.innerHTML=err();return}
+o.innerHTML=b("Equity floor (static limit)","$"+f(S*(1-L)))+b("Max loss allowed","$"+f(S*L),"hl")+b("Daily loss allowed","$"+f(S*D))+b("Risk per trade","$"+f(S*r))+b("Full losses to hit max limit",Math.ceil(Math.log(1-L)/Math.log(1-r)-1e-9))+(D>0?b("Full losses to hit daily limit",Math.ceil(Math.log(1-D)/Math.log(1-r)-1e-9)):"")}
+var fn={1:c1,2:c2,3:c3,4:c4};
+function all(){c1();c2();c3();c4()}
+document.querySelectorAll(".tabs button").forEach(function(btn){btn.addEventListener("click",function(){
+document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-selected",x===btn)});
+for(var i=1;i<=4;i++)$("p"+i).hidden=String(i)!==btn.dataset.t})});
+document.querySelectorAll("#dd input,#dd textarea").forEach(function(el){el.addEventListener("input",all)});
+all()})();
+</script>
+</body>
+</html>
