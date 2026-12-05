@@ -51,6 +51,26 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "xauusd-weekly-forecast-december-7-11-2026",
+    title: "XAUUSD Weekly Forecast Dec 7–11, 2026 | Gold, Fed & CPI",
+    description:
+      "XAUUSD weekly forecast for Dec 7–11, 2026: gold near $3,787 before the Fed decision and US CPI. Key levels, dot plot, CPI and GMT, CET, PKT times.",
+    cardDescription:
+      "Gold rose 3.6% last week to near $3,787 after a weak jobs report reversed an early drop. See XAUUSD levels, the Fed decision and dot plot, US CPI and GMT, CET and PKT times for Dec 7–11.",
+    displayDate: "December 5, 2026",
+    publishedAt: "2026-12-05T12:00:00+05:00",
+    modifiedAt: "2026-12-05T12:00:00+05:00",
+    author: {
+      name: "Forex Wizard",
+      url: "https://forexwizard.online/about/",
+    },
+    image: "/blog/xauusd-weekly-forecast-december-7-11-2026.jpg",
+    imageAlt:
+      "XAUUSD weekly forecast December 7 to 11 2026 showing gold near 3787 with key support resistance levels ahead of the Fed decision, dot plot and US CPI",
+    tags: ["XAUUSD", "Gold", "Weekly Forecast", "FOMC"],
+    readingTime: "12 min read",
+  },
+  {
     slug: "xauusd-weekly-forecast-november-23-27-2026",
     title: "XAUUSD Weekly Forecast Nov 23–27, 2026 | Gold Near $3,500",
     description:
