@@ -59,7 +59,7 @@ export const blogPosts: BlogPost[] = [
       "Gold rose 3.6% last week to near $3,787 after a weak jobs report reversed an early drop. See XAUUSD levels, the Fed decision and dot plot, US CPI and GMT, CET and PKT times for Dec 7–11.",
     displayDate: "December 5, 2026",
     publishedAt: "2026-12-05T12:00:00+05:00",
-    modifiedAt: "2026-12-05T12:00:00+05:00",
+    modifiedAt: "2026-12-05T22:13:40+05:00",
     author: {
       name: "Forex Wizard",
       url: "https://forexwizard.online/about/",

@@ -352,7 +352,7 @@ export default function WeeklyForecastDec7Dec11Page() {
                   <strong className="text-foreground/90">Nov 26–30:</strong> US markets were closed for Thanksgiving. Gold closed Friday, November 27 near $3,654, a weekly gain of about 3%. It ended November near $3,627, down about 6.4% for the month.
                 </p>
                 <p>
-                  <strong className="text-foreground/90">Dec 1–3:</strong> Gold climbed through the week and rose about 2% on Thursday to close near $3,733, helped by lower jobless claims and a stable stock market.
+                  <strong className="text-foreground/90">Dec 1–3:</strong> Gold climbed through the week and rose about 2% on Thursday to close near $3,733, helped by lower jobless claims.
                 </p>
                 <p>
                   <strong className="text-foreground/90">Friday, Dec 4:</strong> Gold fell about $100 to $3,630 before the jobs report. Nonfarm payrolls then came in at −6,000, the dollar and Treasury yields dipped, and a sell-off in cryptocurrencies added safe-haven demand. Gold reversed and closed near $3,787 after trading as high as roughly $3,790, according to InvestingLive&apos;s late-Friday wrap. For the earlier part of this move, see our{" "}
@@ -620,7 +620,7 @@ export default function WeeklyForecastDec7Dec11Page() {
                 <strong className="text-foreground/90">Swiss National Bank (Thu).</strong> The SNB decision mainly affects the Swiss franc, but it can move the dollar and safe-haven flows. It is a useful reference for European traders.
               </p>
               <p>
-                <strong className="text-foreground/90">US government funding deadline (Fri).</strong> Federal funding runs out at the end of Friday, December 11. A shutdown would begin on December 12 if Congress does not act, which can delay data releases and add to uncertainty.
+                <strong className="text-foreground/90">US government funding deadline (Fri).</strong> Federal funding runs out at the end of Friday, December 11. A lapse could disrupt affected federal services from December 12, which can delay some data releases and add to uncertainty.
               </p>
               <p>
                 <strong className="text-foreground/90">Eurozone GDP (Mon) and ECB expectations.</strong> The final third-quarter Eurozone GDP estimate arrives on Monday. The ECB and the Bank of England both decide on December 17, and traders will watch the euro and pound for hints.
