@@ -1,0 +1,278 @@
+ROLE: You are my website publishing assistant for forexwizard.online. You already have access to the GitHub repo through the token I gave you. Never print, log or commit the token.
+
+TASK: Publish the weekly article below as a NEW blog post, built exactly like the previous weekly post "XAUUSD Weekly Forecast Nov 23–27, 2026" (https://forexwizard.online/blog/xauusd-weekly-forecast-november-23-27-2026/): same page structure, SEO setup, schema, Table of Contents, Quick Answer box, calendar table (8 columns; desktop table plus mobile cards), by-country time table, EUR/GBP table, FAQ (<details>), "Continue Learning" block, cover image generator and sitemap entry. This is a fresh weekly post, so do NOT include an "Update" box.
+
+IMPORTANT: Write the page file YOURSELF. Do NOT use a subagent or delegate any writing. Copy my article text EXACTLY into the page. Do not paraphrase, shorten, reorder or "improve" any sentence, number, level, time or heading.
+
+STEPS:
+1. Open the Nov 23–27 post's source files and reuse the same structure and components.
+2. Before publishing, check that every internal link in the body returns HTTP 200 on the live site. If a link does not resolve, remove just that link (keep the text) and tell me.
+3. Create the new post from the metadata and body below. Keep all id anchors (quick-answer, key-takeaways, forecast-review, last-week-recap, why-gold-moved, support-resistance, gold-in-eur-gbp, economic-calendar, time-by-country, scenarios, risk-plan, faq) and make the Table of Contents link to them.
+4. The calendar table has 8 columns (Day, Event, New York ET, UK GMT, Europe CET, UAE GST, Pakistan PKT, India IST). Keep it horizontally scrollable on desktop and use the card layout on mobile. The by-country table has 4 columns.
+5. Update the blog index so this post appears FIRST (title, date, read time, tags, excerpt, image). Update the sitemap: add the new URL with lastmod 2026-12-05.
+6. Cover image: generate /blog/xauusd-weekly-forecast-december-7-11-2026.jpg (1200x630) plus the same webp variants as last time. It must show the title "XAUUSD Weekly Forecast Dec 7–11, 2026" and gold near $3,787. Make sure all text is readable and not cut off.
+7. "Continue Learning" cards (use these four): XAUUSD Support and Resistance (/xauusd-support-resistance/); Previous Weekly Forecast (Nov 23–27) (/blog/xauusd-weekly-forecast-november-23-27-2026/) with description "Our previous forecast covering the selloff toward $3,500, US PCE and the Thanksgiving-week rebound."; XAUUSD Fundamental Analysis (/blog/xauusd-fundamental-analysis/); XAUUSD Lot Size Calculator (/xauusd-lot-size/). Then check whether https://forexwizard.online/xauusd-weekly-forecast/ returns HTTP 200. If it does, add it as a fifth card or link titled "All Weekly XAUUSD Forecasts" (description "Every weekly gold forecast in one place, with the latest edition on top."). If it does not exist, skip this and tell me.
+8. Schema (JSON-LD): Article (datePublished and dateModified 2026-12-05, author and publisher "Forex Wizard", publisher logo https://forexwizard.online/brand/forexwizard-logo.webp, mainEntityOfPage = canonical), FAQPage built from the visible FAQ (7 questions, text must match exactly), BreadcrumbList (Home > Blog > this post). Do not duplicate any schema the site already generates.
+9. Run build/lint. Fix only issues caused by the new post. Do not include worklog or snapshot changes in the commit.
+10. Commit with the message: "Add XAUUSD weekly forecast Dec 7–11, 2026". Push the same way as before.
+11. After deployment, check the live page with curl using "Cache-Control: no-cache" and a cache-busting query. Confirm: HTTP 200; one H1; the title and meta description match; canonical correct; Table of Contents, Quick Answer and 7 FAQ questions visible; the calendar table has 8 columns; the by-country table is present; the cover image loads; the blog index lists it first. If /xauusd-weekly-forecast/ exists, confirm its "Latest" card now points to this new post and its archive count increased by one. In your report, print the exact list of all H2 headings and the 7 FAQ questions as they appear on the live page, the number of calendar columns, and the commit link.
+
+RULES: Do not touch other posts or unrelated files. Do not delete anything. No force-push. Publish the text as written.
+
+SEO REQUIREMENTS (apply exactly): exactly ONE H1; H2/H3 as written, no skipped levels; title tag, meta description, keywords, canonical, OG and Twitter tags as below; internal links keep their anchor text and no nofollow; external links get rel="noopener noreferrer"; the cover image is eager-loaded (LCP) with width/height and the alt text below; keep the Table of Contents, Quick Answer, tables and FAQ as visible HTML.
+
+======== POST METADATA ========
+Title (H1): XAUUSD Weekly Forecast Dec 7–11, 2026: Gold Before the Fed Decision and US CPI
+SEO title tag: XAUUSD Weekly Forecast Dec 7–11, 2026 | Gold, Fed & CPI
+Slug: xauusd-weekly-forecast-december-7-11-2026
+Canonical URL: https://forexwizard.online/blog/xauusd-weekly-forecast-december-7-11-2026/
+Publish date: December 5, 2026
+Read time: 12 min read
+Tags: XAUUSD, Gold, Weekly Forecast, FOMC
+Meta description: XAUUSD weekly forecast for Dec 7–11, 2026: gold near $3,787 before the Fed decision and US CPI. Key levels, dot plot, CPI and GMT, CET, PKT times.
+Meta keywords: XAUUSD weekly forecast, gold forecast this week, XAUUSD analysis, gold price prediction, XAUUSD key levels, gold price today, Fed rate hike gold, Fed decision gold forecast, Fed dot plot gold, XAUUSD support and resistance, gold forecast December 2026, Fed decision time UK, FOMC decision time GMT, FOMC decision time Pakistan, US CPI time UK, US CPI release time GMT, US CPI time Pakistan, gold price in euros, gold price in pounds, XAUEUR forecast, XAUGBP forecast, gold forecast UK, XAUUSD forecast Europe, gold forecast GMT time
+Blog index excerpt: Gold rose 3.6% last week to near $3,787 after a weak jobs report reversed an early drop. See XAUUSD levels, the Fed decision and dot plot, US CPI and GMT, CET and PKT times for Dec 7–11.
+Cover image file: /blog/xauusd-weekly-forecast-december-7-11-2026.jpg
+Cover image alt: XAUUSD weekly forecast December 7 to 11 2026 showing gold near 3787 with key support resistance levels ahead of the Fed decision, dot plot and US CPI
+
+======== ARTICLE BODY START ========
+
+# XAUUSD Weekly Forecast Dec 7–11, 2026: Gold Before the Fed Decision and US CPI
+
+*By the Forex Wizard Team · Published December 5, 2026 · Data through Friday's close (Dec 4) · 12 min read*
+
+<a id="quick-answer"></a>
+## Quick Answer: Gold Forecast This Week
+
+**Gold (XAUUSD) closed Friday near $3,787, up about 3.6% on the week for a second straight weekly gain, after a weak US jobs report (−6,000) reversed an early $100 drop. For Dec 7–11, support is $3,740–$3,700, then $3,654–$3,630. Resistance is $3,800–$3,820 and $3,850–$3,870. The Fed decision (Wednesday, 19:00 GMT / 20:00 CET / 00:00 PKT Thursday) and US CPI (Thursday, 13:30 GMT / 14:30 CET / 18:30 PKT) are the key events.**
+
+**In this article:**
+- [Key takeaways](#key-takeaways)
+- [How our last forecast played out](#forecast-review)
+- [The last two weeks recap](#last-week-recap)
+- [Why gold moved](#why-gold-moved)
+- [Support and resistance levels](#support-resistance)
+- [Gold price in euros and pounds](#gold-in-eur-gbp)
+- [Economic calendar (GMT, CET, PKT)](#economic-calendar)
+- [Release times by country](#time-by-country)
+- [Bullish, bearish and range scenarios](#scenarios)
+- [Risk plan for Fed week](#risk-plan)
+- [FAQ](#faq)
+
+This XAUUSD weekly forecast covers the December 7–11, 2026 trading week. Gold has rebounded about 10% from its November 25 low and posted two straight weekly gains, but the bigger picture is still a market far below its January record. This week brings the Fed's last decision of 2026, with a new set of rate projections (the "dot plot"), followed one day later by the November US CPI report. Because the Fed decides before it sees the CPI data, the market could reprice quickly. UK and European readers will also find gold in euros and pounds and every release in local time below.
+
+*This article is educational market analysis, not financial advice or a trading signal. Prices are spot XAUUSD unless stated, and levels may differ by $10–$20 between brokers. Gold is moving unusually fast, so treat every level with extra caution.*
+
+<a id="key-takeaways"></a>
+## Gold Price Forecast This Week: Key Takeaways
+
+- **Price:** Spot gold closed Friday near $3,787. It fell about $100 to $3,630 before the jobs report, then reversed and rose roughly $150 after it.
+- **Performance:** Gold gained about 3.6% last week from $3,654, its second straight weekly gain. It is about 10% above the November 25 low of $3,426, about 12% lower in 2026 and roughly a third below its January record near $5,595.
+- **Jobs report:** Nonfarm payrolls fell 6,000 in November against a forecast of about +90,000, and September and October were revised down by a combined 78,000. Unemployment fell to 4.0% because the labor force shrank, and wages rose 0.2%. The survey's response rate was low (about 57%), which adds noise.
+- **Fed:** Rates are at 3.75%–4.00%. A 25 bp hike to 4.00%–4.25% on Wednesday is still the base case, and prediction markets priced it at around 90% or higher. The jobs miss reduced expectations for more hikes in 2027.
+- **Dollar and yields:** The dollar index closed near 104.9 after hitting a 21-month high of 105.31, and had its sixth straight weekly gain, the longest in about two years. The 10-year Treasury yield is near 5.0%.
+- **Currencies and gold in EUR/GBP:** EUR/USD closed near 1.0834 and GBP/USD near 1.2988. Gold was about €3,495 and £2,916 per ounce.
+- **Key levels:** Support is $3,740–$3,700, then $3,654–$3,630 and $3,500–$3,520. Resistance is $3,800–$3,820, $3,850–$3,870 and $3,925–$3,960.
+- **This week's events:** Eurozone GDP (Mon), Fed decision, dot plot and press conference (Wed), Swiss National Bank and US CPI (Thu) and the US government funding deadline (Fri).
+
+<a id="forecast-review"></a>
+## How Our Last Forecast Played Out
+
+Our [Nov 23–27 weekly forecast](https://forexwizard.online/blog/xauusd-weekly-forecast-november-23-27-2026/) described two paths. The bearish path said hot PCE or GDP data and a hawkish Fed could push gold below $3,513–$3,500 toward $3,450–$3,475 and about $3,400. The bullish path said gold could rebound from oversold levels, reclaim $3,575–$3,590 and then climb toward $3,625–$3,650 and $3,685–$3,725.
+
+Both played out in sequence. On Wednesday, November 25, core PCE came in at 3.3% and third-quarter GDP was revised up to 4.3%. Gold fell to about $3,426, just below our $3,450–$3,475 zone and close to the $3,400 reference, then recovered more than $150 the same day. By Friday, November 27 it had closed near $3,654, above $3,625–$3,650, and it moved through $3,685–$3,725 the following week. We did not publish a forecast for November 30–December 4, so the recap below covers both weeks. Levels are reference zones, not guarantees, and markets do not always follow a plan this closely.
+
+<a id="last-week-recap"></a>
+## What Happened to Gold in the Last Two Weeks (Nov 23–Dec 4)?
+
+**Nov 23–25:** A rebound in tech stocks lifted gold about 2.7% on Monday, but it slid back on Tuesday. On Wednesday, third-quarter GDP was revised up to 4.3% from 3.4%, headline PCE inflation was 3.8% and core PCE rose to 3.3% year-on-year, above the 3.2% forecast. Gold fell to about $3,426, its lowest level since August 2025 and its first break below $3,500 since September 2025. It then rebounded more than $150 as tech stocks recovered and closed near $3,588.
+
+**Nov 26–30:** US markets were closed for Thanksgiving. Gold closed Friday, November 27 near $3,654, a weekly gain of about 3%. It ended November near $3,627, down about 6.4% for the month.
+
+**Dec 1–3:** Gold climbed through the week and rose about 2% on Thursday to close near $3,733, helped by lower jobless claims and a stable stock market.
+
+**Friday, Dec 4:** Gold fell about $100 to $3,630 before the jobs report. Nonfarm payrolls then came in at −6,000, the dollar and Treasury yields dipped, and a sell-off in cryptocurrencies added safe-haven demand. Gold reversed and closed near $3,787 after trading as high as roughly $3,790. For the earlier part of this move, see our [Nov 16–20 weekly forecast](https://forexwizard.online/blog/xauusd-weekly-forecast-november-16-20-2026/) and our [US CPI October 14 gold analysis](https://forexwizard.online/blog/us-cpi-october-14-2026-gold-xauusd/).
+
+<a id="why-gold-moved"></a>
+## Why Did Gold Move? The Main Drivers
+
+### 1. An oversold rebound after a deep selloff
+Gold had fallen about 9% in one week in November and touched a one-year low on November 25. Bargain hunting, a recovery in tech stocks and short covering drove a rebound of about 10% over the next ten days.
+
+### 2. A weak jobs report cooled the 2027 outlook
+November payrolls fell 6,000 and earlier months were revised down by 78,000. The dollar and Treasury yields dipped, and traders trimmed bets on further hikes in 2027. Fed hike pricing for this week barely changed, so the effect on gold came from the outlook beyond December. Some economists urged caution, noting that November's survey response rate was low and that the figure may be revised.
+
+### 3. The Fed is still raising rates
+Third-quarter GDP growth of 4.3%, core PCE inflation of 3.3% (the highest since 2023) and a 4.0% unemployment rate keep the Fed on a tightening path. A 25 bp hike on Wednesday is the base case. Higher rates raise the opportunity cost of holding gold, which pays no interest.
+
+### 4. A strong but slightly softer dollar
+The dollar index hit a 21-month high on Friday before pulling back after the jobs data, and it is still on its sixth straight weekly gain. The euro touched its lowest level since April 2025 and sterling a 20-month low during the week. A strong dollar makes gold more expensive for buyers in other currencies.
+
+### 5. Equity and crypto volatility
+In November, an equity rout forced selling in gold. On Friday, a crypto sell-off supported gold as a safe haven. The relationship between gold and risk assets has been unstable, which is why moves have been so sharp in both directions. Read our guide to [XAUUSD fundamental analysis](https://forexwizard.online/blog/xauusd-fundamental-analysis/) to see how the Fed, real yields and the dollar drive gold.
+
+<a id="support-resistance"></a>
+## XAUUSD Support and Resistance Levels for Dec 7–11
+
+Levels come from recent price action and may differ by $10–$20 between brokers. Treat them as zones, not exact lines. For how to mark these zones yourself, see our guide to [XAUUSD support and resistance](https://forexwizard.online/xauusd-support-resistance/).
+
+| Type | Zone | Why it matters |
+|---|---|---|
+| Resistance 4 | $3,925–$3,960 | Mid-November high area and a major recovery target |
+| Resistance 3 | $3,850–$3,870 | Former one-year-low zone, broken on Nov 18, and the Oct 30 low |
+| Resistance 2 | $3,800–$3,820 | Round number and the first major test above Friday's high |
+| Resistance 1 | $3,790–$3,800 | Friday's high area |
+| **Current price** | **~$3,787** | Spot gold near Friday's close |
+| Support 1 | $3,730–$3,740 | Thursday's close and the area gold reclaimed after the jobs report |
+| Support 2 | ~$3,700 | Psychological level |
+| Support 3 | $3,654–$3,630 | Nov 27 close and Friday's pre-data low |
+| Support 4 | $3,500–$3,520 | Round number and the Nov 20 low zone |
+| Support 5 | ~$3,426 | Nov 25 low and the lowest price since August 2025 |
+
+**Technical read:** Gold has rebounded about 10% from its November 25 low and made two weekly gains, but it remains in a long-term downtrend and is far below its January record. Friday's $250 swing (down $100, then up $150) shows that buyers and sellers are both active. As long as gold holds above $3,700, the recovery stays intact. A close above $3,850–$3,870 would be the first sign of a larger trend change. A drop below $3,630 would put $3,500 back in play.
+
+**Weekend gap risk:** News over the weekend on the Fed, tariffs, tech stocks or the US budget can cause a gap at the Sunday market open. Check spreads and prices before placing any order in the first hour of the week.
+
+<a id="gold-in-eur-gbp"></a>
+## Gold Price in Euros and Pounds (XAUEUR and XAUGBP)
+
+Gold is priced in US dollars, so its price in euros and pounds depends on XAUUSD and the exchange rate. At Friday's closing rates (EUR/USD near 1.0834 and GBP/USD near 1.2988), gold was worth about €3,495 and £2,916 per ounce. These are calculated figures, not broker quotes.
+
+Gold rose about 3.6% last week in dollars, and by roughly 4.5% in both euros and pounds, because both currencies fell against the dollar. EUR/USD dropped 0.8% on the week to touch its lowest since April 2025, and GBP/USD fell 0.9% to a 20-month low near 1.2940 during the week. Both the ECB and the Bank of England meet on December 17, and ECB policymaker Joachim Nagel said on Friday that more tightening may be needed.
+
+| XAUUSD level | In euros (EUR/USD 1.0834) | In pounds (GBP/USD 1.2988) |
+|---|---|---|
+| $3,870 | ~€3,572 | ~£2,980 |
+| $3,820 | ~€3,526 | ~£2,941 |
+| **$3,787 (Friday close)** | **~€3,495** | **~£2,916** |
+| $3,740 | ~€3,452 | ~£2,880 |
+| $3,700 | ~€3,415 | ~£2,849 |
+| $3,630 | ~€3,351 | ~£2,795 |
+
+The euro and pound values shift whenever EUR/USD or GBP/USD move, so recalculate before you trade. A hawkish Fed would likely lift the dollar and pull gold in euros and pounds lower, while a cautious Fed could do the opposite.
+
+<a id="economic-calendar"></a>
+## Economic Calendar This Week: Dec 7–11, 2026 (ET, GMT, CET and PKT)
+
+**Time zones this week:** There are no clock changes. New York is on EST, the UK is on GMT and Central Europe is on CET. New York is 5 hours behind London, 6 hours behind Central Europe and 10 hours behind Pakistan. So 8:30 AM ET = 13:30 GMT = 14:30 CET = 18:30 PKT, and 2:00 PM ET = 19:00 GMT = 20:00 CET = 00:00 PKT (next day). **The Fed decision arrives at midnight in Pakistan and at 00:30 in India.**
+
+| Day | Event | New York (ET) | UK (GMT) | Europe (CET) | UAE (GST) | Pakistan (PKT) | India (IST) |
+|---|---|---|---|---|---|---|---|
+| Mon, Dec 7 | Eurozone Q3 GDP (final) and employment | 05:00 | 10:00 | 11:00 | 14:00 | 15:00 | 15:30 |
+| Tue, Dec 8 | US trade balance (Oct) | 08:30 | 13:30 | 14:30 | 17:30 | 18:30 | 19:00 |
+| Wed, Dec 9 | **Fed decision, statement and new projections (dot plot)** | 14:00 | 19:00 | 20:00 | 23:00 | 00:00 (Thu) | 00:30 (Thu) |
+| Wed, Dec 9 | **Fed Chair Warsh press conference** | 14:30 | 19:30 | 20:30 | 23:30 | 00:30 (Thu) | 01:00 (Thu) |
+| Thu, Dec 10 | Swiss National Bank decision | 03:30 | 08:30 | 09:30 | 12:30 | 13:30 | 14:00 |
+| Thu, Dec 10 | **US CPI inflation (Nov) and weekly jobless claims** | 08:30 | 13:30 | 14:30 | 17:30 | 18:30 | 19:00 |
+| Fri, Dec 11 | US government funding deadline (a shutdown would begin on Dec 12 if Congress does not act) | n/a | n/a | n/a | n/a | n/a | n/a |
+
+*Release times follow each agency's usual schedule, so check your platform's calendar before the event.*
+
+### Events that matter most for gold
+
+**Fed decision and dot plot (Wed, 19:00 GMT / 20:00 CET / 00:00 PKT Thursday).** This is the key event. The Fed is expected to raise rates by 25 bp to 4.00%–4.25%, so the market's attention will be on the new projections and Chair Warsh's press conference. If the dot plot shows more hikes in 2027, the dollar and yields could rise and pressure gold. If the Fed signals that it is close to pausing, gold could extend its rebound. A decision to hold or to raise by 50 bp would be a surprise and cause large moves. Fed officials are in their usual quiet period before the meeting, so there are no Fed speakers before the decision.
+
+**US CPI (Thu, 13:30 GMT / 14:30 CET / 18:30 PKT).** November CPI arrives the morning after the Fed decision. In October, headline CPI rose 0.4% and core CPI rose 0.3%, the third monthly core gain of 0.3% in a row. The Fed will decide without seeing this data, so a hot or cool reading can quickly change expectations for 2027.
+
+**Swiss National Bank (Thu).** The SNB decision mainly affects the Swiss franc, but it can move the dollar and safe-haven flows. It is a useful reference for European traders.
+
+**US government funding deadline (Fri).** Federal funding runs out at the end of Friday, December 11. A shutdown would begin on December 12 if Congress does not act, which can delay data releases and add to uncertainty.
+
+**Eurozone GDP (Mon) and ECB expectations.** The final third-quarter Eurozone GDP estimate arrives on Monday. The ECB and the Bank of England both decide on December 17, and traders will watch the euro and pound for hints.
+
+**Just beyond this week:** US PPI is due on December 15, US retail sales on December 16, the ECB and Bank of England decisions on December 17, the Bank of Japan on December 18 and PCE inflation on December 23.
+
+<a id="time-by-country"></a>
+## US Data Release Times by Country (8:30 AM ET and 2:00 PM ET)
+
+Use this table for US CPI and jobless claims (Thursday, 8:30 AM New York time) and the Fed decision (Wednesday, 2:00 PM New York time). The press conference follows 30 minutes later.
+
+| City / region | Time zone | Local time of the 8:30 AM ET release | Local time of the 2:00 PM ET release (Fed decision) |
+|---|---|---|---|
+| New York, Washington, Toronto | EST (UTC−5) | 8:30 AM | 2:00 PM |
+| Chicago, Dallas | CST (UTC−6) | 7:30 AM | 1:00 PM |
+| London, Dublin, Lisbon (UK / Ireland / Portugal) | GMT (UTC+0) | 1:30 PM | 7:00 PM |
+| Paris, Berlin, Frankfurt, Madrid, Rome, Zurich | CET (UTC+1) | 2:30 PM | 8:00 PM |
+| Lagos (Nigeria) | WAT (UTC+1) | 2:30 PM | 8:00 PM |
+| Athens, Cairo, Johannesburg | EET / SAST (UTC+2) | 3:30 PM | 9:00 PM |
+| Istanbul, Riyadh, Doha, Nairobi, Moscow | UTC+3 | 4:30 PM | 10:00 PM |
+| Dubai, Abu Dhabi, Muscat (UAE / Oman) | GST (UTC+4) | 5:30 PM | 11:00 PM |
+| Karachi, Lahore, Islamabad (Pakistan) | PKT (UTC+5) | 6:30 PM | 12:00 AM (next day) |
+| Mumbai, Delhi (India) | IST (UTC+5:30) | 7:00 PM | 12:30 AM (next day) |
+| Dhaka (Bangladesh) | UTC+6 | 7:30 PM | 1:00 AM (next day) |
+| Bangkok, Jakarta | UTC+7 | 8:30 PM | 2:00 AM (next day) |
+| Singapore, Hong Kong, Kuala Lumpur, Manila, Perth | UTC+8 | 9:30 PM | 3:00 AM (next day) |
+| Tokyo, Seoul | UTC+9 | 10:30 PM | 4:00 AM (next day) |
+| Sydney, Melbourne | AEDT (UTC+11) | 12:30 AM (next day) | 6:00 AM (next day) |
+
+**Quick rule:** UK = New York + 5 hours, Central Europe = New York + 6, UAE = New York + 9, Pakistan = New York + 10, India = New York + 10.5. Use our [Forex Market Hours & Live Session Clock](https://forexwizard.online/tools/forex-market-hours/) to see sessions in your own time zone.
+
+<a id="scenarios"></a>
+## Gold Price Prediction: Bullish, Bearish and Range Scenarios
+
+These are conditional scenarios, not predictions or trading signals.
+
+### Bullish scenario: a cautious Fed extends the rebound
+**Conditions:** The Fed raises by 25 bp but the dot plot and Chair Warsh signal fewer hikes in 2027 or a coming pause, US CPI comes in softer than expected, the dollar eases from its 21-month high and Treasury yields slip below 5%.
+**What to watch:** A hold above $3,700 and a break above $3,800–$3,820 would be the first sign of strength, followed by $3,850–$3,870. A close above $3,870 would put $3,925–$3,960 in play.
+**Weakens this scenario:** A close below $3,730.
+
+### Bearish scenario: a hawkish Fed and hot CPI
+**Conditions:** The dot plot points to more hikes in 2027, Chair Warsh sounds hawkish, core CPI is 0.3% or higher again, the dollar makes fresh highs and yields rise.
+**What to watch:** A break and close below $3,730–$3,700 would open $3,654–$3,630. A move through that area would put $3,500–$3,520 in focus, then the November 25 low near $3,426.
+**Weakens this scenario:** A quick recovery above $3,820.
+
+### Range scenario: whipsaw around the Fed and CPI
+**Conditions:** The Fed delivers the expected 25 bp hike with a balanced message, and CPI is close to forecasts.
+**What to watch:** Price rotating between roughly $3,700 and $3,850, with sharp spikes at 19:00 GMT on Wednesday and 13:30 GMT on Thursday that may reverse. Friday's $250 swing shows how quickly moves can flip in both directions.
+
+<a id="risk-plan"></a>
+## How to Prepare for Fed Week
+
+Gold swung about $250 in one session on Friday and has moved 2–3% in a day several times in the past three weeks. Risk control matters more than usual.
+
+- **Expect fast moves and wide spreads** at the Fed decision (19:00 GMT), the press conference (19:30 GMT) and US CPI (13:30 GMT on Thursday).
+- **Avoid trading the first minutes after a release** unless you have a clear plan. Let the first reaction settle, especially during the press conference, when the tone can reverse the first move.
+- **Size positions for the stop-loss distance.** Bigger volatility means a smaller lot size. Use our [XAUUSD lot size calculator](https://forexwizard.online/xauusd-lot-size/) and read our guide to [forex risk management for beginners](https://forexwizard.online/blog/forex-risk-management-for-beginners/).
+- **Check your margin.** Large swings with high leverage can trigger margin calls quickly. See your free margin with the [XAUUSD Margin & Leverage Calculator](https://forexwizard.online/tools/xauusd-margin-calculator/).
+- **Plan for the late-night release.** The Fed decision arrives at 20:00 CET, 23:00 in the UAE and midnight in Pakistan. Do not hold a trade you cannot watch.
+- **Know your sessions.** Read [why XAUUSD volatility changes by trading session](https://forexwizard.online/blog/xauusd-volatility-trading-sessions/) and our [best time to trade forex](https://forexwizard.online/blog/best-time-to-trade-forex/) guide.
+- **If you follow signals,** read [how to follow forex signals](https://forexwizard.online/blog/how-to-follow-forex-signals/) and never risk money you cannot afford to lose.
+
+For our main hub on gold market structure, visit [XAUUSD Analysis](https://forexwizard.online/xauusd-analysis/) and our [Gold Signals](https://forexwizard.online/gold-signals/) page.
+
+<a id="faq"></a>
+## FAQ: XAUUSD Forecast Dec 7–11, 2026
+
+### What is the XAUUSD forecast for December 7–11, 2026?
+Gold closed last week near $3,787, up about 3.6% on the week. Support is $3,740–$3,700, then $3,654–$3,630. Resistance is $3,800–$3,820 and $3,850–$3,870. The Fed decision on Wednesday and US CPI on Thursday are the key events. This is educational analysis, not a prediction.
+
+### What time is the Fed decision in the UK, Europe, UAE, India and Pakistan?
+The Fed announces its decision on Wednesday, December 9 at 2:00 PM ET. That is 19:00 GMT in the UK, 20:00 CET in Europe, 23:00 in the UAE, 00:00 PKT on Thursday in Pakistan and 00:30 IST on Thursday in India. The press conference follows 30 minutes later.
+
+### What time is US CPI in the UK, Europe, UAE, India and Pakistan?
+November CPI is released on Thursday, December 10 at 8:30 AM ET. That is 13:30 GMT in the UK, 14:30 CET in Europe, 17:30 in the UAE, 18:30 PKT in Pakistan and 19:00 IST in India. Weekly jobless claims come out at the same time.
+
+### What is the gold price in euros and pounds this week?
+At Friday's closing exchange rates, gold was worth about €3,495 per ounce (EUR/USD near 1.0834) and about £2,916 per ounce (GBP/USD near 1.2988). These figures are calculated from XAUUSD and move with both gold and the exchange rates.
+
+### Will gold go up or down after the Fed decision?
+It depends on the message. A 25 bp hike is already expected, so the dot plot and Chair Warsh's press conference matter most. A hawkish message could push gold lower, while a signal that the Fed is nearing a pause could support a further rebound. Expect sharp moves in both directions.
+
+### Why did gold rise after the weak US jobs report?
+US payrolls fell by 6,000 in November against a forecast gain of about 90,000. That weakened the dollar and lowered Treasury yields, and traders trimmed bets on more hikes in 2027. A sell-off in cryptocurrencies also boosted safe-haven demand, and gold rose about $150 from its Friday low.
+
+### What is the Fed dot plot and why does it matter for gold?
+The dot plot shows where each Fed official expects the interest rate to be at the end of the next few years. Traders use it to judge how many more hikes or cuts are likely. Higher expected rates tend to strengthen the dollar and pressure gold, while a lower rate path can support gold.
+
+## Final Thoughts
+
+Gold enters the Fed's last meeting of the year after two weekly gains, but the dollar is near a 21-month high and the Fed is still raising rates. The decision and the dot plot on Wednesday, followed by US CPI on Thursday, are the biggest tests, and a US government funding deadline adds uncertainty on Friday. Respect the key levels, plan around the calendar in your local time (GMT, CET or PKT), keep position sizes small, and let price confirm a scenario before acting.
+
+For more educational XAUUSD analysis and weekly outlooks, join the Forex Wizard community on Telegram: [Join Forex Wizard Telegram](https://t.me/ForexWizzz)
+
+**Risk Disclaimer:** Forex, gold and other financial markets involve significant risk of loss and are not suitable for all investors. Past performance does not guarantee future results. The content in this article is for educational and informational purposes only and should not be considered financial advice or a recommendation to buy or sell any instrument.
+
+**Sources and data:** [U.S. Bureau of Labor Statistics, The Employment Situation, November 2026](https://www.bls.gov/news.release/archives/empsit_12042026.htm); [U.S. Bureau of Economic Analysis](https://www.bea.gov/data/gdp/gross-domestic-product) GDP and PCE releases; Reuters, CNBC, Kitco and Investing.com spot data; CME FedWatch and prediction-market odds (as reported by Reuters and others); FXStreet and Reuters currency data; public economic calendars. Euro and pound gold prices are calculated from XAUUSD and the closing EUR/USD and GBP/USD rates. All figures as of December 4–5, 2026.
+
+======== ARTICLE BODY END ========
